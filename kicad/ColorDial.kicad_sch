@@ -203,7 +203,7 @@
 					(center -2.032 0)
 					(radius 0.4572)
 					(stroke
-						(width 0)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -215,7 +215,7 @@
 						(xy -1.651 0.254) (xy 1.651 2.286)
 					)
 					(stroke
-						(width 0)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -226,7 +226,7 @@
 					(center 2.032 2.54)
 					(radius 0.4572)
 					(stroke
-						(width 0)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -237,7 +237,7 @@
 					(center 2.032 -2.54)
 					(radius 0.4572)
 					(stroke
-						(width 0)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -250,7 +250,7 @@
 					(start -3.175 3.81)
 					(end 3.175 -3.81)
 					(stroke
-						(width 0)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -392,7 +392,7 @@
 					(start -4 21.59)
 					(end 4 18.59)
 					(stroke
-						(width 0.25)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -953,10 +953,7 @@
 			(embedded_fonts no)
 		)
 		(symbol "ColorDial:LCD_1602A"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
+			(pin_names (offset 1.016))
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1016,29 +1013,29 @@
 				)
 			)
 			(symbol "LCD_1602A_0_1"
-(rectangle (start -35.56 17.78) (end 35.56 -11.43) (stroke (width 0.18) (type default)) (fill (type background)))
-(rectangle (start -31.2 8.8) (end 31.2 -8.6) (stroke (width 0.18) (type default)) (fill (type none)))
-(rectangle (start -27.5 6.0) (end 27.5 -5.8) (stroke (width 0.18) (type default)) (fill (type none)))
-(text "GND" (at -19.05 15.0 0) (effects (font (size 0.70 0.70))))
-(text "VDD" (at -16.51 15.0 0) (effects (font (size 0.70 0.70))))
-(text "V0" (at -13.97 15.0 0) (effects (font (size 0.70 0.70))))
-(text "RS" (at -11.43 15.0 0) (effects (font (size 0.70 0.70))))
-(text "RW" (at -8.89 15.0 0) (effects (font (size 0.70 0.70))))
-(text "E" (at -6.35 15.0 0) (effects (font (size 0.70 0.70))))
-(text "D0" (at -3.81 15.0 0) (effects (font (size 0.70 0.70))))
-(text "D1" (at -1.27 15.0 0) (effects (font (size 0.70 0.70))))
-(text "D2" (at 1.27 15.0 0) (effects (font (size 0.70 0.70))))
-(text "D3" (at 3.81 15.0 0) (effects (font (size 0.70 0.70))))
-(text "D4" (at 6.35 15.0 0) (effects (font (size 0.70 0.70))))
-(text "D5" (at 8.89 15.0 0) (effects (font (size 0.70 0.70))))
-(text "D6" (at 11.43 15.0 0) (effects (font (size 0.70 0.70))))
-(text "D7" (at 13.97 15.0 0) (effects (font (size 0.70 0.70))))
-(text "BLA" (at 16.51 15.0 0) (effects (font (size 0.70 0.70))))
-(text "BLK" (at 19.05 15.0 0) (effects (font (size 0.70 0.70))))
+(rectangle (start -35.56 10.16) (end 35.56 -10.16) (stroke (width 0.254) (type default)) (fill (type background)))
+(rectangle (start -31.2 7.8) (end 31.2 -4.5) (stroke (width 0.254) (type default)) (fill (type none)))
+(rectangle (start -27.5 5.4) (end 27.5 -2.0) (stroke (width 0.254) (type default)) (fill (type none)))
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 )
 			(symbol "LCD_1602A_1_1"
 				(pin passive line
-					(at -19.05 22.86 270)
+					(at -19.05 -15.24 90)
 					(length 5.08)
 					(name "GND"
 						(effects
@@ -1056,7 +1053,7 @@
 					)
 				)
 				(pin passive line
-					(at -16.51 22.86 270)
+					(at -16.51 -15.24 90)
 					(length 5.08)
 					(name "VDD"
 						(effects
@@ -1074,7 +1071,7 @@
 					)
 				)
 				(pin passive line
-					(at -13.97 22.86 270)
+					(at -13.97 -15.24 90)
 					(length 5.08)
 					(name "V0"
 						(effects
@@ -1092,7 +1089,7 @@
 					)
 				)
 				(pin passive line
-					(at -11.43 22.86 270)
+					(at -11.43 -15.24 90)
 					(length 5.08)
 					(name "RS"
 						(effects
@@ -1110,7 +1107,7 @@
 					)
 				)
 				(pin passive line
-					(at -8.89 22.86 270)
+					(at -8.89 -15.24 90)
 					(length 5.08)
 					(name "RW"
 						(effects
@@ -1128,7 +1125,7 @@
 					)
 				)
 				(pin passive line
-					(at -6.35 22.86 270)
+					(at -6.35 -15.24 90)
 					(length 5.08)
 					(name "E"
 						(effects
@@ -1146,7 +1143,7 @@
 					)
 				)
 				(pin passive line
-					(at -3.81 22.86 270)
+					(at -3.81 -15.24 90)
 					(length 5.08)
 					(name "D0"
 						(effects
@@ -1164,7 +1161,7 @@
 					)
 				)
 				(pin passive line
-					(at -1.27 22.86 270)
+					(at -1.27 -15.24 90)
 					(length 5.08)
 					(name "D1"
 						(effects
@@ -1182,7 +1179,7 @@
 					)
 				)
 				(pin passive line
-					(at 1.27 22.86 270)
+					(at 1.27 -15.24 90)
 					(length 5.08)
 					(name "D2"
 						(effects
@@ -1200,7 +1197,7 @@
 					)
 				)
 				(pin passive line
-					(at 3.81 22.86 270)
+					(at 3.81 -15.24 90)
 					(length 5.08)
 					(name "D3"
 						(effects
@@ -1218,7 +1215,7 @@
 					)
 				)
 				(pin passive line
-					(at 6.35 22.86 270)
+					(at 6.35 -15.24 90)
 					(length 5.08)
 					(name "D4"
 						(effects
@@ -1236,7 +1233,7 @@
 					)
 				)
 				(pin passive line
-					(at 8.89 22.86 270)
+					(at 8.89 -15.24 90)
 					(length 5.08)
 					(name "D5"
 						(effects
@@ -1254,7 +1251,7 @@
 					)
 				)
 				(pin passive line
-					(at 11.43 22.86 270)
+					(at 11.43 -15.24 90)
 					(length 5.08)
 					(name "D6"
 						(effects
@@ -1272,7 +1269,7 @@
 					)
 				)
 				(pin passive line
-					(at 13.97 22.86 270)
+					(at 13.97 -15.24 90)
 					(length 5.08)
 					(name "D7"
 						(effects
@@ -1290,7 +1287,7 @@
 					)
 				)
 				(pin passive line
-					(at 16.51 22.86 270)
+					(at 16.51 -15.24 90)
 					(length 5.08)
 					(name "BLA"
 						(effects
@@ -1308,7 +1305,7 @@
 					)
 				)
 				(pin passive line
-					(at 19.05 22.86 270)
+					(at 19.05 -15.24 90)
 					(length 5.08)
 					(name "BLK"
 						(effects
@@ -1395,7 +1392,7 @@
 					(start -17.78 17.78)
 					(end 17.78 -17.78)
 					(stroke
-						(width 0.18)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1406,7 +1403,7 @@
 					(start -10.9 10.9)
 					(end 10.9 -10.9)
 					(stroke
-						(width 0.18)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1417,7 +1414,7 @@
 					(start -8.98 8.98)
 					(end -6.22 6.22)
 					(stroke
-						(width 0.16)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1428,7 +1425,7 @@
 					(start -8.98 5.18)
 					(end -6.22 2.42)
 					(stroke
-						(width 0.16)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1439,7 +1436,7 @@
 					(start -8.98 1.38)
 					(end -6.22 -1.38)
 					(stroke
-						(width 0.16)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1450,7 +1447,7 @@
 					(start -8.98 -2.42)
 					(end -6.22 -5.18)
 					(stroke
-						(width 0.16)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1461,7 +1458,7 @@
 					(start -8.98 -6.22)
 					(end -6.22 -8.98)
 					(stroke
-						(width 0.16)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1472,7 +1469,7 @@
 					(center -7.6 7.6)
 					(radius 0.6)
 					(stroke
-						(width 0.15)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1483,7 +1480,7 @@
 					(center -7.6 3.8)
 					(radius 0.6)
 					(stroke
-						(width 0.15)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1494,7 +1491,7 @@
 					(center -7.6 0)
 					(radius 0.6)
 					(stroke
-						(width 0.15)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1505,7 +1502,7 @@
 					(center -7.6 -3.8)
 					(radius 0.6)
 					(stroke
-						(width 0.15)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1516,7 +1513,7 @@
 					(center -7.6 -7.6)
 					(radius 0.6)
 					(stroke
-						(width 0.15)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1527,7 +1524,7 @@
 					(start -5.18 8.98)
 					(end -2.42 6.22)
 					(stroke
-						(width 0.16)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1538,7 +1535,7 @@
 					(start -5.18 5.18)
 					(end -2.42 2.42)
 					(stroke
-						(width 0.16)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1549,7 +1546,7 @@
 					(start -5.18 1.38)
 					(end -2.42 -1.38)
 					(stroke
-						(width 0.16)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1560,7 +1557,7 @@
 					(start -5.18 -2.42)
 					(end -2.42 -5.18)
 					(stroke
-						(width 0.16)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1571,7 +1568,7 @@
 					(start -5.18 -6.22)
 					(end -2.42 -8.98)
 					(stroke
-						(width 0.16)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1582,7 +1579,7 @@
 					(center -3.8 7.6)
 					(radius 0.6)
 					(stroke
-						(width 0.15)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1593,7 +1590,7 @@
 					(center -3.8 3.8)
 					(radius 0.6)
 					(stroke
-						(width 0.15)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1604,7 +1601,7 @@
 					(center -3.8 0)
 					(radius 0.6)
 					(stroke
-						(width 0.15)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1615,7 +1612,7 @@
 					(center -3.8 -3.8)
 					(radius 0.6)
 					(stroke
-						(width 0.15)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1626,7 +1623,7 @@
 					(center -3.8 -7.6)
 					(radius 0.6)
 					(stroke
-						(width 0.15)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1637,7 +1634,7 @@
 					(start -1.38 8.98)
 					(end 1.38 6.22)
 					(stroke
-						(width 0.16)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1648,7 +1645,7 @@
 					(start -1.38 5.18)
 					(end 1.38 2.42)
 					(stroke
-						(width 0.16)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1659,7 +1656,7 @@
 					(start -1.38 1.38)
 					(end 1.38 -1.38)
 					(stroke
-						(width 0.16)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1670,7 +1667,7 @@
 					(start -1.38 -2.42)
 					(end 1.38 -5.18)
 					(stroke
-						(width 0.16)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1681,7 +1678,7 @@
 					(start -1.38 -6.22)
 					(end 1.38 -8.98)
 					(stroke
-						(width 0.16)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1692,7 +1689,7 @@
 					(center 0 7.6)
 					(radius 0.6)
 					(stroke
-						(width 0.15)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1703,7 +1700,7 @@
 					(center 0 3.8)
 					(radius 0.6)
 					(stroke
-						(width 0.15)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1714,7 +1711,7 @@
 					(center 0 0)
 					(radius 0.6)
 					(stroke
-						(width 0.15)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1725,7 +1722,7 @@
 					(center 0 -3.8)
 					(radius 0.6)
 					(stroke
-						(width 0.15)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1736,7 +1733,7 @@
 					(center 0 -7.6)
 					(radius 0.6)
 					(stroke
-						(width 0.15)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1747,7 +1744,7 @@
 					(start 2.42 8.98)
 					(end 5.18 6.22)
 					(stroke
-						(width 0.16)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1758,7 +1755,7 @@
 					(start 2.42 5.18)
 					(end 5.18 2.42)
 					(stroke
-						(width 0.16)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1769,7 +1766,7 @@
 					(start 2.42 1.38)
 					(end 5.18 -1.38)
 					(stroke
-						(width 0.16)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1780,7 +1777,7 @@
 					(start 2.42 -2.42)
 					(end 5.18 -5.18)
 					(stroke
-						(width 0.16)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1791,7 +1788,7 @@
 					(start 2.42 -6.22)
 					(end 5.18 -8.98)
 					(stroke
-						(width 0.16)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1802,7 +1799,7 @@
 					(center 3.8 7.6)
 					(radius 0.6)
 					(stroke
-						(width 0.15)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1813,7 +1810,7 @@
 					(center 3.8 3.8)
 					(radius 0.6)
 					(stroke
-						(width 0.15)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1824,7 +1821,7 @@
 					(center 3.8 0)
 					(radius 0.6)
 					(stroke
-						(width 0.15)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1835,7 +1832,7 @@
 					(center 3.8 -3.8)
 					(radius 0.6)
 					(stroke
-						(width 0.15)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1846,7 +1843,7 @@
 					(center 3.8 -7.6)
 					(radius 0.6)
 					(stroke
-						(width 0.15)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1857,7 +1854,7 @@
 					(start 6.22 8.98)
 					(end 8.98 6.22)
 					(stroke
-						(width 0.16)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1868,7 +1865,7 @@
 					(start 6.22 5.18)
 					(end 8.98 2.42)
 					(stroke
-						(width 0.16)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1879,7 +1876,7 @@
 					(start 6.22 1.38)
 					(end 8.98 -1.38)
 					(stroke
-						(width 0.16)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1890,7 +1887,7 @@
 					(start 6.22 -2.42)
 					(end 8.98 -5.18)
 					(stroke
-						(width 0.16)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1901,7 +1898,7 @@
 					(start 6.22 -6.22)
 					(end 8.98 -8.98)
 					(stroke
-						(width 0.16)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1912,7 +1909,7 @@
 					(center 7.6 7.6)
 					(radius 0.6)
 					(stroke
-						(width 0.15)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1923,7 +1920,7 @@
 					(center 7.6 3.8)
 					(radius 0.6)
 					(stroke
-						(width 0.15)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1934,7 +1931,7 @@
 					(center 7.6 0)
 					(radius 0.6)
 					(stroke
-						(width 0.15)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1945,7 +1942,7 @@
 					(center 7.6 -3.8)
 					(radius 0.6)
 					(stroke
-						(width 0.15)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1956,7 +1953,7 @@
 					(center 7.6 -7.6)
 					(radius 0.6)
 					(stroke
-						(width 0.15)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -2246,7 +2243,7 @@
 						(xy 0 0.75) (xy 1.8 2.7)
 					)
 					(stroke
-						(width 0.18)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -2257,7 +2254,7 @@
 					(center 0 0)
 					(radius 0.55)
 					(stroke
-						(width 0.18)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -2268,7 +2265,7 @@
 					(center 0 0)
 					(radius 3.45)
 					(stroke
-						(width 0.18)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -2279,7 +2276,7 @@
 					(center 0 0)
 					(radius 5.08)
 					(stroke
-						(width 0.18)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -2469,7 +2466,7 @@
 						(xy 0 0.75) (xy 1.8 2.7)
 					)
 					(stroke
-						(width 0.18)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -2480,7 +2477,7 @@
 					(center 0 0)
 					(radius 0.55)
 					(stroke
-						(width 0.18)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -2491,7 +2488,7 @@
 					(center 0 0)
 					(radius 3.45)
 					(stroke
-						(width 0.18)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -2502,7 +2499,7 @@
 					(center 0 0)
 					(radius 5.08)
 					(stroke
-						(width 0.18)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -2692,7 +2689,7 @@
 						(xy 0 0.75) (xy 1.8 2.7)
 					)
 					(stroke
-						(width 0.18)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -2703,7 +2700,7 @@
 					(center 0 0)
 					(radius 0.55)
 					(stroke
-						(width 0.18)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -2714,7 +2711,7 @@
 					(center 0 0)
 					(radius 3.45)
 					(stroke
-						(width 0.18)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -2725,7 +2722,7 @@
 					(center 0 0)
 					(radius 5.08)
 					(stroke
-						(width 0.18)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -2801,7 +2798,7 @@
 		(uuid "14d215c4-f8ca-4c44-be0f-fdf33f7b3766")
 	)
 	(no_connect
-		(at 158.75 119.38)
+		(at 158.75 118.11)
 		(uuid "198a7758-cc3b-460d-a9ba-834c70b858d2")
 	)
 	(no_connect
@@ -2812,10 +2809,7 @@
 		(at 52.07 58.42)
 		(uuid "3fdd0242-094b-4be0-9463-2ad95165cbd9")
 	)
-	(no_connect
-		(at 149.86 48.26)
-		(uuid "43760d50-9253-40bd-97ba-2da5f4cb5531")
-	)
+	
 	(no_connect
 		(at 210.82 58.42)
 		(uuid "4c9e253c-6629-4691-bfb7-544023967f76")
@@ -2828,10 +2822,7 @@
 		(at 52.07 81.28)
 		(uuid "571ab7d8-b441-4cc0-a328-552c07125f19")
 	)
-	(no_connect
-		(at 154.94 48.26)
-		(uuid "614eb921-bbb9-462e-8c90-3671bdfc1753")
-	)
+	
 	(no_connect
 		(at 97.79 76.2)
 		(uuid "70f9fdb7-4781-434d-8d88-33204bc29964")
@@ -2852,10 +2843,7 @@
 		(at 256.54 58.42)
 		(uuid "7d153b37-9cda-4116-ab30-18d1437ae874")
 	)
-	(no_connect
-		(at 152.4 48.26)
-		(uuid "8d5426a0-50f7-4be0-8446-fab3d99c79e0")
-	)
+	
 	(no_connect
 		(at 256.54 50.8)
 		(uuid "9b1637c5-3fe7-4fee-98b3-84c28bcf25b8")
@@ -2876,10 +2864,7 @@
 		(at 97.79 55.88)
 		(uuid "e09dc54f-0a90-484c-85dc-0004af6551b8")
 	)
-	(no_connect
-		(at 157.48 48.26)
-		(uuid "e4be977c-4558-44d2-9806-324dbd67b4a5")
-	)
+	
 	(no_connect
 		(at 52.07 63.5)
 		(uuid "e62f178c-4e76-456c-87c4-544e13871169")
@@ -2892,16 +2877,7 @@
 		(at 97.79 83.82)
 		(uuid "ea7d9f4d-320e-4979-ac4e-1e541d829a50")
 	)
-	(wire
-		(pts
-			(xy 160.02 48.26) (xy 160.02 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0ff03b0e-4bd6-4ee2-98b3-6e8dcd077b67")
-	)
+	
 	(wire
 		(pts
 			(xy 97.79 50.8) (xy 102.87 50.8)
@@ -2932,16 +2908,7 @@
 		)
 		(uuid "26953df9-0864-4ba6-9d5d-3247bceb6c49")
 	)
-	(wire
-		(pts
-			(xy 139.7 48.26) (xy 139.7 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2d730be9-3875-43c0-b2e5-a4a91be20eee")
-	)
+	
 	(wire
 		(pts
 			(xy 123.19 127) (xy 123.19 132.08)
@@ -2982,16 +2949,7 @@
 		)
 		(uuid "3a9324b0-845c-4965-849d-131df2ca8097")
 	)
-	(wire
-		(pts
-			(xy 172.72 48.26) (xy 172.72 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3a94fe7b-1294-448e-a7d0-2cd0f7041ad3")
-	)
+	
 	(wire
 		(pts
 			(xy 97.79 68.58) (xy 102.87 68.58)
@@ -3012,26 +2970,8 @@
 		)
 		(uuid "3b03f6a9-5fd9-4868-b4c3-2d2c83555b82")
 	)
-	(wire
-		(pts
-			(xy 167.64 48.26) (xy 167.64 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3f3fa924-79eb-48db-aa7d-ce8ca85da255")
-	)
-	(wire
-		(pts
-			(xy 144.78 48.26) (xy 144.78 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "44fa8778-6cfa-41b2-b81e-bd3d7b74d3a6")
-	)
+	
+	
 	(wire
 		(pts
 			(xy 52.07 71.12) (xy 46.99 71.12)
@@ -3052,16 +2992,7 @@
 		)
 		(uuid "48968eda-945c-4752-af83-5f7b3dd9573f")
 	)
-	(wire
-		(pts
-			(xy 142.24 48.26) (xy 142.24 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "56048c27-3b17-4e32-a2e8-44b20710f250")
-	)
+	
 	(wire
 		(pts
 			(xy 97.79 78.74) (xy 102.87 78.74)
@@ -3092,26 +3023,8 @@
 		)
 		(uuid "7323aed3-6296-41ba-86e9-61cf05dc1546")
 	)
-	(wire
-		(pts
-			(xy 162.56 48.26) (xy 162.56 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "74d82345-5acb-4399-ad2f-80165ef3ee77")
-	)
-	(wire
-		(pts
-			(xy 165.1 48.26) (xy 165.1 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7d1a9be1-bbc3-4ecc-a571-7085a1abbe92")
-	)
+	
+	
 	(wire
 		(pts
 			(xy 125.73 127) (xy 125.73 132.08)
@@ -3182,36 +3095,9 @@
 		)
 		(uuid "af9c40cf-2f1c-4135-ab38-a2696f8c62d9")
 	)
-	(wire
-		(pts
-			(xy 170.18 48.26) (xy 170.18 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b1eb06e0-afa2-46d2-9197-9d967eee20af")
-	)
-	(wire
-		(pts
-			(xy 147.32 48.26) (xy 147.32 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c27e0d3a-b62c-4221-92e7-64a3bc1cca32")
-	)
-	(wire
-		(pts
-			(xy 134.62 48.26) (xy 134.62 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c2ecc363-b94a-47ff-b93f-d7df1ea209b9")
-	)
+	
+	
+	
 	(wire
 		(pts
 			(xy 210.82 53.34) (xy 205.74 53.34)
@@ -3224,7 +3110,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 116.84) (xy 143.51 116.84)
+			(xy 148.59 115.57) (xy 143.51 115.57)
 		)
 		(stroke
 			(width 0)
@@ -3232,16 +3118,7 @@
 		)
 		(uuid "c97909c5-6a1d-48fc-b9e0-f18b5a82608e")
 	)
-	(wire
-		(pts
-			(xy 137.16 48.26) (xy 137.16 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ccfa7df9-7c28-4bbf-9f33-5713b3441eca")
-	)
+	
 	(wire
 		(pts
 			(xy 97.79 73.66) (xy 102.87 73.66)
@@ -3264,7 +3141,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 114.3) (xy 163.83 114.3)
+			(xy 158.75 113.03) (xy 163.83 113.03)
 		)
 		(stroke
 			(width 0)
@@ -3312,16 +3189,7 @@
 		)
 		(uuid "07526168-08ce-4da5-aa71-37694a7e86e3")
 	)
-	(label "GND"
-		(at 139.7 43.18 90)
-		(effects
-			(font
-				(size 0.9 0.9)
-			)
-			(justify left bottom)
-		)
-		(uuid "0e10dd0e-aae3-4093-80de-68a1cb790a79")
-	)
+	
 	(label "MODE"
 		(at 102.87 66.04 0)
 		(effects
@@ -3352,16 +3220,7 @@
 		)
 		(uuid "308e48e2-86c7-4c07-b170-a37002acd1b7")
 	)
-	(label "LCD_E"
-		(at 147.32 43.18 90)
-		(effects
-			(font
-				(size 0.9 0.9)
-			)
-			(justify left bottom)
-		)
-		(uuid "31246f64-a19e-4294-9f24-b47cd735fc95")
-	)
+	
 	(label "POT_G"
 		(at 102.87 71.12 0)
 		(effects
@@ -3372,16 +3231,7 @@
 		)
 		(uuid "35d59394-170c-41e2-b871-c099fba82342")
 	)
-	(label "LCD_RS"
-		(at 142.24 43.18 90)
-		(effects
-			(font
-				(size 0.9 0.9)
-			)
-			(justify left bottom)
-		)
-		(uuid "36a56ab3-2666-498a-9a14-1f8550793963")
-	)
+	
 	(label "LED_DATA"
 		(at 102.87 68.58 0)
 		(effects
@@ -3402,16 +3252,7 @@
 		)
 		(uuid "3d85253d-52f8-44a6-a018-b85bf271573a")
 	)
-	(label "LCD_D6"
-		(at 165.1 43.18 90)
-		(effects
-			(font
-				(size 0.9 0.9)
-			)
-			(justify left bottom)
-		)
-		(uuid "3fe70ab6-0789-4680-bf59-b882a84d69fd")
-	)
+	
 	(label "POT_B"
 		(at 123.19 132.08 90)
 		(effects
@@ -3453,7 +3294,7 @@
 		(uuid "526ae6f5-8fe0-4b2c-afe8-142e2b141cfe")
 	)
 	(label "GND"
-		(at 163.83 114.3 0)
+		(at 163.83 113.03 0)
 		(effects
 			(font
 				(size 1 1)
@@ -3482,26 +3323,8 @@
 		)
 		(uuid "70d8598b-7f06-46b2-9ecf-9fa58f8e2581")
 	)
-	(label "VIN"
-		(at 137.16 43.18 90)
-		(effects
-			(font
-				(size 0.9 0.9)
-			)
-			(justify left bottom)
-		)
-		(uuid "715b7172-bdee-4ee0-98f8-1eb6c655af9c")
-	)
-	(label "GND"
-		(at 144.78 43.18 90)
-		(effects
-			(font
-				(size 0.9 0.9)
-			)
-			(justify left bottom)
-		)
-		(uuid "7756d3aa-3886-473e-a592-7494078007a2")
-	)
+	
+	
 	(label "LCD_D5"
 		(at 46.99 73.66 0)
 		(effects
@@ -3512,18 +3335,9 @@
 		)
 		(uuid "77e9e824-625f-4104-971b-e45561262313")
 	)
-	(label "VIN"
-		(at 170.18 43.18 90)
-		(effects
-			(font
-				(size 0.9 0.9)
-			)
-			(justify left bottom)
-		)
-		(uuid "79870163-72fb-4715-92e1-f9379a617930")
-	)
+	
 	(label "MODE"
-		(at 143.51 116.84 0)
+		(at 143.51 115.57 0)
 		(effects
 			(font
 				(size 1 1)
@@ -3542,16 +3356,7 @@
 		)
 		(uuid "886ae372-9be2-40de-a2d8-1ccf7e30eafe")
 	)
-	(label "LCD_D4"
-		(at 160.02 43.18 90)
-		(effects
-			(font
-				(size 0.9 0.9)
-			)
-			(justify left bottom)
-		)
-		(uuid "8b7d6054-a263-4b41-afcf-d9357bb235cb")
-	)
+	
 	(label "POT_B"
 		(at 102.87 78.74 0)
 		(effects
@@ -3572,16 +3377,7 @@
 		)
 		(uuid "a46730dd-1c03-444a-8120-1687a17843fc")
 	)
-	(label "LCD_D7"
-		(at 167.64 43.18 90)
-		(effects
-			(font
-				(size 0.9 0.9)
-			)
-			(justify left bottom)
-		)
-		(uuid "a6e8b284-62a1-4f60-895a-64de3e92838c")
-	)
+	
 	(label "VIN"
 		(at 102.87 50.8 0)
 		(effects
@@ -3622,16 +3418,7 @@
 		)
 		(uuid "b58819f0-13de-4051-9831-b4976ed51935")
 	)
-	(label "LCD_D5"
-		(at 162.56 43.18 90)
-		(effects
-			(font
-				(size 0.9 0.9)
-			)
-			(justify left bottom)
-		)
-		(uuid "d297a485-e1ab-46d4-a65b-205f9eb9926e")
-	)
+	
 	(label "POT_R"
 		(at 102.87 73.66 0)
 		(effects
@@ -3652,16 +3439,7 @@
 		)
 		(uuid "d53fb48a-94ab-4d18-af13-c1c176138fbf")
 	)
-	(label "GND"
-		(at 172.72 43.18 90)
-		(effects
-			(font
-				(size 0.9 0.9)
-			)
-			(justify left bottom)
-		)
-		(uuid "d5c43055-03f8-474e-bda9-fbb6d78022b3")
-	)
+	
 	(label "GND"
 		(at 125.73 132.08 90)
 		(effects
@@ -3682,16 +3460,7 @@
 		)
 		(uuid "e70baa02-05f9-469c-85d3-c2899d2a906d")
 	)
-	(label "GND"
-		(at 134.62 43.18 90)
-		(effects
-			(font
-				(size 0.9 0.9)
-			)
-			(justify left bottom)
-		)
-		(uuid "f0847716-a2be-4740-b7dd-7147437e4168")
-	)
+	
 	(label "LCD_RS"
 		(at 46.99 86.36 0)
 		(effects
@@ -3735,7 +3504,7 @@
 			)
 		)
 		(property "Value" "Potentiometer (10k)\nR / H"
-			(at 62.23 139.7 0)
+			(at 62.23 108.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3815,7 +3584,7 @@
 			)
 		)
 		(property "Value" "Potentiometer (10k)\nB / I"
-			(at 123.19 139.7 0)
+			(at 123.19 108.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3874,7 +3643,7 @@
 	)
 	(symbol
 		(lib_id "ColorDial:LCD_1602A")
-		(at 153.67 71.12 0)
+		(at 153.67 58.42 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3895,7 +3664,7 @@
 			)
 		)
 		(property "Value" "LCD 1602A"
-			(at 153.67 92.71 0)
+			(at 153.67 45.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4014,7 +3783,7 @@
 			)
 		)
 		(property "Value" "Potentiometer (10k)\nG / S"
-			(at 92.71 139.7 0)
+			(at 92.71 108.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4329,7 +4098,7 @@
 	)
 	(symbol
 		(lib_id "ColorDial:CHAVE")
-		(at 153.67 116.84 0)
+		(at 153.67 115.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4339,7 +4108,7 @@
 		(dnp no)
 		(uuid "e32277c7-ade1-4ed2-8e86-c480d80f4300")
 		(property "Reference" "SW1"
-			(at 153.67 109.22 0)
+			(at 153.67 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4350,7 +4119,7 @@
 			)
 		)
 		(property "Value" "Switch\nRGB / HSI"
-			(at 153.67 109.76 0)
+			(at 153.67 108.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4360,7 +4129,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 153.67 116.84 0)
+			(at 153.67 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4370,7 +4139,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 153.67 116.84 0)
+			(at 153.67 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4380,7 +4149,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 153.67 116.84 0)
+			(at 153.67 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4407,4 +4176,50 @@
 			)
 		)
 	)
+
+(wire (pts (xy 134.62 73.66) (xy 134.62 78.74)) (stroke (width 0) (type default)) (uuid "14cb8731-df17-4cfb-8f19-280bcdd22cdf"))
+(label "GND" (at 134.62 78.74 270) (effects (font (size 0.9 0.9)) (justify left bottom)) (uuid "edf6ada5-e4dd-4935-932d-e41e846c179e"))
+(wire (pts (xy 137.16 73.66) (xy 137.16 78.74)) (stroke (width 0) (type default)) (uuid "81191f5f-7626-4f98-a471-66a88b1c809a"))
+(label "VIN" (at 137.16 78.74 270) (effects (font (size 0.9 0.9)) (justify left bottom)) (uuid "2c4f1185-8099-46b9-85a1-2168e5238468"))
+(wire (pts (xy 139.70 73.66) (xy 139.70 78.74)) (stroke (width 0) (type default)) (uuid "87924003-2cde-4a93-995c-d8bd070d6e29"))
+(label "GND" (at 139.70 78.74 270) (effects (font (size 0.9 0.9)) (justify left bottom)) (uuid "d9147a91-dc87-47d0-bb32-f643bb95d18f"))
+(wire (pts (xy 142.24 73.66) (xy 142.24 78.74)) (stroke (width 0) (type default)) (uuid "46f0fa0b-9791-4e0f-a95c-48efe29a7183"))
+(label "LCD_RS" (at 142.24 78.74 270) (effects (font (size 0.9 0.9)) (justify left bottom)) (uuid "11e4ecfc-bbb5-4763-83f0-45d15e779bb2"))
+(wire (pts (xy 144.78 73.66) (xy 144.78 78.74)) (stroke (width 0) (type default)) (uuid "7cf45c44-9410-448b-9502-ec70d32d3166"))
+(label "GND" (at 144.78 78.74 270) (effects (font (size 0.9 0.9)) (justify left bottom)) (uuid "7bf27780-5226-4d3a-8f12-44a45cf20736"))
+(wire (pts (xy 147.32 73.66) (xy 147.32 78.74)) (stroke (width 0) (type default)) (uuid "4d9b1745-a5e3-468b-952b-67e363ff19fb"))
+(label "LCD_E" (at 147.32 78.74 270) (effects (font (size 0.9 0.9)) (justify left bottom)) (uuid "25cec7f7-b165-4030-8436-6d8c542e5a67"))
+(no_connect (at 149.86 73.66) (uuid "a6392b71-e1fe-4a35-a19d-31afb694db93"))
+(no_connect (at 152.40 73.66) (uuid "744df614-a64c-4a70-82cc-e84d7e34d9c0"))
+(no_connect (at 154.94 73.66) (uuid "1ddc338a-aaed-4a1b-9608-68371a17dcd6"))
+(no_connect (at 157.48 73.66) (uuid "056f72c9-20ae-47ee-b7b9-4cbf3640dd61"))
+(wire (pts (xy 160.02 73.66) (xy 160.02 78.74)) (stroke (width 0) (type default)) (uuid "146ddbb0-6a38-4459-bd0c-b58d7d2297f4"))
+(label "LCD_D4" (at 160.02 78.74 270) (effects (font (size 0.9 0.9)) (justify left bottom)) (uuid "1b24405e-1d19-49b4-9c4b-a0213efe95d9"))
+(wire (pts (xy 162.56 73.66) (xy 162.56 78.74)) (stroke (width 0) (type default)) (uuid "b91f6ba2-0ac1-418f-a539-ab1a5a61ce0d"))
+(label "LCD_D5" (at 162.56 78.74 270) (effects (font (size 0.9 0.9)) (justify left bottom)) (uuid "dd281842-14ac-45ab-974b-3d9b42f57050"))
+(wire (pts (xy 165.10 73.66) (xy 165.10 78.74)) (stroke (width 0) (type default)) (uuid "bd4e0f52-df9d-48aa-a26e-393b0aabfce9"))
+(label "LCD_D6" (at 165.10 78.74 270) (effects (font (size 0.9 0.9)) (justify left bottom)) (uuid "9bbb192b-298f-4ccd-8956-bec7fb5ac6fb"))
+(wire (pts (xy 167.64 73.66) (xy 167.64 78.74)) (stroke (width 0) (type default)) (uuid "2828ac3f-ac4d-4229-94f8-629be586c4d4"))
+(label "LCD_D7" (at 167.64 78.74 270) (effects (font (size 0.9 0.9)) (justify left bottom)) (uuid "917b979c-81fa-4e9c-a366-47e40b85f04f"))
+(wire (pts (xy 170.18 73.66) (xy 170.18 78.74)) (stroke (width 0) (type default)) (uuid "56fbdf75-4806-4b7c-ace3-a8d9cf2a9204"))
+(label "VIN" (at 170.18 78.74 270) (effects (font (size 0.9 0.9)) (justify left bottom)) (uuid "a47ec785-235f-46ee-9cba-5d233b2b5efd"))
+(wire (pts (xy 172.72 73.66) (xy 172.72 78.74)) (stroke (width 0) (type default)) (uuid "ade888cd-d99f-4b71-a404-330854f578b4"))
+(label "GND" (at 172.72 78.74 270) (effects (font (size 0.9 0.9)) (justify left bottom)) (uuid "d8d89bec-3a59-4a44-a66a-7e7d639f4630"))
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 )
