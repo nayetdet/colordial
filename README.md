@@ -2,6 +2,14 @@
 
 A hands-on RGB and HSI color mixer with live LCD feedback and a 25-pixel WS2812B matrix.
 
+## Components
+
+- ESP32 DevKit V1, 30-pin (DOIT or compatible)
+- 3 × 10 kΩ linear potentiometers
+- 1602A 16 × 2 LCD, 16-pin parallel interface
+- 5 × 5 WS2812B RGB LED matrix
+- SS12D00G4 3-pin SPDT slide switch
+
 ## Schematic
 
 ![ColorDial schematic](assets/schematic.png)
