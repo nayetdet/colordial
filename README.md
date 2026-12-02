@@ -2,6 +2,12 @@
 
 A hands-on RGB and HSI color mixer with live LCD feedback and a 25-pixel WS2812B matrix.
 
+## Schematic
+
+![ColorDial schematic](assets/schematic.png)
+
+The editable KiCad project is in [`kicad/`](kicad/ColorDial.kicad_pro).
+
 ## Build and upload
 
 This project uses PlatformIO. Required libraries are listed in `platformio.ini`.

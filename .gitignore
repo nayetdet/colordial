@@ -1,2 +1,6 @@
 .pio
 .vscode
+kicad/*.kicad_prl
+kicad/*.bak
+kicad/~*.lck
+kicad/*-backups/
